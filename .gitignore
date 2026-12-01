@@ -1,0 +1,4 @@
+flink-job/target/
+__pycache__/
+*.pyc
+.idea/
